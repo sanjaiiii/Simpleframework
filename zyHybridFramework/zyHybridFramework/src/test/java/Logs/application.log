@@ -1,0 +1,6 @@
+01/05/2024 09:46:46 DEBUG devpinoyLogger:29 - OR Property file loaded
+01/05/2024 09:46:46 DEBUG devpinoyLogger:35 - Config Property file loaded
+01/05/2024 09:46:46 DEBUG devpinoyLogger:44 - All the APIs loaded
+01/05/2024 09:46:47 DEBUG devpinoyLogger:47 - My Contact Form Loaded
+01/05/2024 09:46:47 DEBUG devpinoyLogger:21 - Opening the Browser
+01/05/2024 09:46:47 DEBUG devpinoyLogger:22 - object = webdriver.chrome.driver. value = C:\Users\wwwsa\Downloads\chromedriver-win64 (2)\chromedriver-win64\chromedriver.exe.
